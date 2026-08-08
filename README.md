@@ -145,8 +145,8 @@ minutes. Run `lake update` only if you intend to move the Mathlib pin.
 See [`CITATION.cff`](CITATION.cff), or:
 
 ```bibtex
-@software{alexeyev-markov-lean,
-  author = {Alexeyev, Anton},
+@software{alekseev-markov-lean,
+  author = {Alekseev, Anton},
   title  = {Markov normal algorithms are exactly the partial recursive
             functions: a Lean 4 formalization with two independent proofs
             of the compilation direction},

@@ -5,7 +5,7 @@ title: >-
   a Lean 4 formalization with two independent proofs of the compilation
   direction
 authors:
-  - family-names: Alexeyev
+  - family-names: Alekseev
     given-names: Anton
 repository-code: "https://github.com/alexeyev/markov-normal-algorithms-lean"
 keywords:
