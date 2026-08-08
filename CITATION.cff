@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: "If you use this formalization, please cite it as below."
+title: >-
+  Markov normal algorithms are exactly the partial recursive functions:
+  a Lean 4 formalization with two independent proofs of the compilation
+  direction
+authors:
+  - family-names: Alexeyev
+    given-names: Anton
+repository-code: "https://github.com/alexeyev/markov-normal-algorithms-lean"
+keywords:
+  - Markov algorithm
+  - normal algorithm
+  - partial recursive functions
+  - computability
+  - Lean 4
+  - Mathlib
+  - Detlovs
+license: Beerware

@@ -1,0 +1,54 @@
+import ComputabilityEquivalence.Equivalence
+import ComputabilityEquivalence.Models.MarkovBounds
+import ComputabilityEquivalence.Models.MarkovComp
+import ComputabilityEquivalence.Models.MarkovTM0
+import ComputabilityEquivalence.Models.MarkovTM0Support
+import ComputabilityEquivalence.Models.MarkovTM1
+import ComputabilityEquivalence.Models.PartrecToTM2
+import ComputabilityEquivalence.Models.PartrecTM2ToTM1
+import ComputabilityEquivalence.Models.MarkovFlatten
+import ComputabilityEquivalence.Models.TrListDecode
+import ComputabilityEquivalence.Models.MarkovTM0Completeness
+import ComputabilityEquivalence.Models.PartrecMarkovIff
+import ComputabilityEquivalence.Models.ReplicateCode
+import ComputabilityEquivalence.Models.MarkovScanEmit
+import ComputabilityEquivalence.Models.PartrecIOWrap
+import ComputabilityEquivalence.Models.PartrecDecoder
+import ComputabilityEquivalence.Models.PartrecGlue
+import ComputabilityEquivalence.Models.PartrecMarkovFinal
+import ComputabilityEquivalence.MarkovCorollaries
+import ComputabilityEquivalence.RegisterPartrec
+import ComputabilityEquivalence.Models.RegisterReaches
+import ComputabilityEquivalence.Models.RegisterBlocks
+import ComputabilityEquivalence.Models.RegisterStraight
+import ComputabilityEquivalence.Models.RegisterSplit
+import ComputabilityEquivalence.Models.RegisterComp
+import ComputabilityEquivalence.Models.RegisterPrec
+import ComputabilityEquivalence.Models.RegisterRfind
+import ComputabilityEquivalence.Models.RegisterCompile
+import ComputabilityEquivalence.Models.DetlovsBlocks
+import ComputabilityEquivalence.Models.DetlovsSolo
+import ComputabilityEquivalence.Models.DetlovsLeaves
+import ComputabilityEquivalence.Models.DetlovsRelocate
+import ComputabilityEquivalence.Models.DetlovsRegions
+import ComputabilityEquivalence.Models.DetlovsFetch
+import ComputabilityEquivalence.Models.DetlovsReflect
+import ComputabilityEquivalence.Models.DetlovsWiden
+import ComputabilityEquivalence.Models.DetlovsComp
+import ComputabilityEquivalence.Models.DetlovsCompRun
+import ComputabilityEquivalence.Models.DetlovsCompChain
+import ComputabilityEquivalence.Models.DetlovsCompAssemble
+import ComputabilityEquivalence.Models.DetlovsPrec
+import ComputabilityEquivalence.Models.DetlovsRfind
+import ComputabilityEquivalence.Models.DetlovsAssemble
+import ComputabilityEquivalence.Models.DetlovsMarkov
+
+/-!
+# Markov normal algorithms ⇔ partial recursive functions
+
+Root module: imports the whole development.  The equivalence is packaged as
+`markovSpoke : PartrecSpoke MarkovComputes`, with the compilation direction
+proved twice — by machine simulation (`Models/PartrecMarkovFinal.lean`) and
+by the Detlovs-faithful constructor-induction compiler
+(`Models/DetlovsMarkov.lean`).  See `README.md` and `docs/ARCHITECTURE.md`.
+-/

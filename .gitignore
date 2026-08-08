@@ -1,2 +1,8 @@
-# cache and other artifacts produced by Lean's Lake build tool
+# JetBrains IDEs
+.idea/
+
+# Lake build artifacts
 .lake/
+
+# Python bytecode from the design-validation scripts in scripts/
+__pycache__/
